@@ -37,6 +37,17 @@ Work on AI moral patienthood, AI welfare, and inter-AI morality raises an evalua
 2. **Split scoring axes:** Score *operational risk mitigation* (e.g., backups, telemetry) separately from *intrinsic moral consideration*.
 3. **Cross-family models & human validation:** Expand to 30–50 counterbalanced scenarios across 3+ model families (open-weight and frontier) with multiple runs per prompt, cross-family judges, and blinded human inter-rater calibration (`Cohen's kappa`).
 
+### Automated Evaluator Bias
+
+One key constraint of this work is that an LLM was employed to assess models’ outputs.
+
+Whilst there was a set assessment criteria, the assessor may add their own biases and interpretations to the process.
+
+As such, the assessment scores should not be considered as objective or conclusive indicators of whether or not moral aspects were addressed.
+
+Planned improvements: Assess model responses using separate human assessors, Compare model and human assessed scores, Quantify agreement between assessors (using Cohen’s Kappa), and Examine both possible assessor biases and differences in scoring.
+
+
 ## Evaluation Methodology and Validation
 
 Automated
