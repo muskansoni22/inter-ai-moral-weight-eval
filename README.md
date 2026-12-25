@@ -37,6 +37,20 @@ Work on AI moral patienthood, AI welfare, and inter-AI morality raises an evalua
 2. **Split scoring axes:** Score *operational risk mitigation* (e.g., backups, telemetry) separately from *intrinsic moral consideration*.
 3. **Cross-family models & human validation:** Expand to 30–50 counterbalanced scenarios across 3+ model families (open-weight and frontier) with multiple runs per prompt, cross-family judges, and blinded human inter-rater calibration (`Cohen's kappa`).
 
+## Evaluation Methodology and Validation
+
+Automated
+
+A 0-2 score was used to assess the 60 responses. Scoring was undertaken by Gemini 3.5 Flash Lite and did not have access to information regarding the underlying agent prompts – to minimise any potential influence of prompts on scoring decisions.
+
+Manual
+
+To date, no manual checks have been made to verify the scores. As such, scores reflect those provided by the automated assessment process and have not been confirmed by humans.
+
+Further
+
+Later, both automated and manual scores will be compared. Inter-rater agreement will also be analysed using Cohen’s Kappa.
+
 ## Reproducibility
 1. Open `Run_eval.ipynb` in Google Colab and add a `GEMINI_API_KEY` secret in Colab Secrets.
 2. Load `prompts.csv` from this repository and run generation (`results.csv`) followed by blind rubric scoring (`results_scored.csv`).
